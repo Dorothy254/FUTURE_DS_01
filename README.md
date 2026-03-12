@@ -12,7 +12,9 @@ The goal of this project is to transform raw transactional sales data into actio
 
 ##  Dashboard 
 <img width="827" height="439" alt="image" src="https://github.com/user-attachments/assets/99152bb9-dd00-4791-a3f2-1facc882d030" />
-https://app.powerbi.com/view?r=eyJrIjoiZTVkMTExN2QtMTY4MS00MjRmLWI3OTUtYmVkZmFjOTc2YTZlIiwidCI6IjE2ZDgzZWU2LTI1NGEtNDY5ZC1hNmNjLTU0ZTJjYTIzMTNlNyIsImMiOjh9
+
+Interactive Dashboard
+ [https://app.powerbi.com/view?r=eyJrIjoiZTVkMTExN2QtMTY4MS00MjRmLWI3OTUtYmVkZmFjOTc2YTZlIiwidCI6IjE2ZDgzZWU2LTI1NGEtNDY5ZC1hNmNjLTU0ZTJjYTIzMTNlNyIsImMiOjh9]
 
 ---
 
